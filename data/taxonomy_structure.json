@@ -1,0 +1,671 @@
+{
+  "metadata": {
+    "generated": "2025-12-06",
+    "source": "API_SPECIFICATION.md",
+    "total_categories": 3,
+    "total_specialties": 24,
+    "total_products": 136,
+    "total_subcategories": 77
+  },
+  "structure": {
+    "affiliate-products": {
+      "name": "Affiliate Products",
+      "slug": "affiliate-products",
+      "specialties": {
+        "air-purification": {
+          "name": "Air Purification",
+          "subcategories": {
+            "air-purifiers": {
+              "name": "Air Purifiers",
+              "products": [
+                "Ideal Living - AirDoctor",
+                "Jaspr"
+              ]
+            }
+          }
+        },
+        "equipment": {
+          "name": "Equipment",
+          "subcategories": {
+            "allergy-relief": {
+              "name": "Allergy Relief",
+              "products": [
+                "Advanced Allergy Therapeutics"
+              ]
+            },
+            "body-composition": {
+              "name": "Body Composition",
+              "products": [
+                "InBody"
+              ]
+            },
+            "bone-density": {
+              "name": "Bone Density",
+              "products": [
+                "Performance Health Systems (Power Plate)"
+              ]
+            },
+            "brain-health": {
+              "name": "Brain Health",
+              "products": [
+                "Muse"
+              ]
+            },
+            "fitness-equipment": {
+              "name": "Fitness Equipment",
+              "products": [
+                "Power WearHouse"
+              ]
+            },
+            "infrared-saunas": {
+              "name": "Infrared Saunas",
+              "products": [
+                "Relax Saunas",
+                "Sunlighten"
+              ]
+            },
+            "lymphatic-drainage": {
+              "name": "Lymphatic Drainage Solutions",
+              "products": [
+                "Medella Health Limited"
+              ]
+            },
+            "red-light-therapy": {
+              "name": "Red Light Therapy",
+              "products": [
+                "Kineon Inc."
+              ]
+            },
+            "shock-wave-therapy": {
+              "name": "Shock Wave Therapy",
+              "products": [
+                "StemWave",
+                "Wasabi Method LLC"
+              ]
+            },
+            "water-purifiers": {
+              "name": "Water Purifiers",
+              "products": [
+                "Ideal Living - AquaTru"
+              ]
+            },
+            "other-equipment": {
+              "name": "Other Equipment",
+              "products": [
+                "MyVisionFirst"
+              ]
+            }
+          }
+        },
+        "food-nutrition": {
+          "name": "Food and Nutrition",
+          "subcategories": {
+            "coffee": {
+              "name": "Coffee",
+              "products": [
+                "Purity Coffees"
+              ]
+            },
+            "clean-wines": {
+              "name": "Clean Wines",
+              "products": [
+                "Dry Farm Wines"
+              ]
+            },
+            "functional-seasoning": {
+              "name": "Functional Seasoning",
+              "products": [
+                "Castle Hill Foods, Inc"
+              ]
+            },
+            "hydrogen-water": {
+              "name": "Hydrogen Water",
+              "products": [
+                "Mindbody Matrix Hydrogen Rich Water"
+              ]
+            },
+            "protein": {
+              "name": "On the Go Protein",
+              "products": [
+                "Carnivore Snax"
+              ]
+            },
+            "olive-oil": {
+              "name": "Organic Extra Virgin Oil",
+              "products": [
+                "Kasandrinos International"
+              ]
+            },
+            "meal-plans": {
+              "name": "Personalized Meal Plans for Clients",
+              "products": [
+                "That Clean Life"
+              ]
+            },
+            "other-food": {
+              "name": "Others in Food and Nutrition",
+              "products": [
+                "RxSugar"
+              ]
+            }
+          }
+        },
+        "body-optimization": {
+          "name": "Body Optimization",
+          "subcategories": {
+            "brain-retraining": {
+              "name": "Brain Retraining",
+              "products": [
+                "Gupta Program"
+              ]
+            },
+            "essential-oils": {
+              "name": "Essential Oils",
+              "products": [
+                "Vibrant Blue Oils"
+              ]
+            },
+            "infrared": {
+              "name": "Infrared",
+              "products": [
+                "Recharge Health AS"
+              ]
+            },
+            "led-light-therapy": {
+              "name": "LED Light Therapy",
+              "products": [
+                "Mitolux LLC",
+                "Zero Gravity"
+              ]
+            },
+            "skincare": {
+              "name": "Skincare",
+              "products": [
+                "Auro Wellness",
+                "KLEOS+KLEA"
+              ]
+            },
+            "other-optimization": {
+              "name": "Others in Body Optimization",
+              "products": [
+                "Queen of the Thrones"
+              ]
+            }
+          }
+        },
+        "pets": {
+          "name": "Pets",
+          "subcategories": {
+            "pet-food": {
+              "name": "Pet Food",
+              "products": [
+                "The Original Crockpet Diet Inc."
+              ]
+            }
+          }
+        },
+        "supplements": {
+          "name": "Supplements",
+          "subcategories": {
+            "specialty-supplements": {
+              "name": "Specialty Supplements",
+              "products": [
+                "Axolt",
+                "Berkeley Life",
+                "Bioharvest Sciences",
+                "Bioniq",
+                "Biotics Research",
+                "BUBS Naturals",
+                "BWH Labs",
+                "Calocurb",
+                "Calroy Health Sciences",
+                "Healthgevity",
+                "MYOS MD",
+                "MyVitalC",
+                "Natural Health Products LLC",
+                "Nature Provides",
+                "Neurobiologix",
+                "Nuzest USA",
+                "Orasana",
+                "Qualia Life Sciences",
+                "Reignite Wellness by JJ Virgin",
+                "Rootless",
+                "Timeline",
+                "Touchstone Essentials",
+                "True Cellular Formulas",
+                "Upgraded Formulas",
+                "Vitaboom",
+                "Wonderfeel Biosciences"
+              ]
+            },
+            "white-label-supplements": {
+              "name": "White Label Supplements",
+              "products": [
+                "BWH Labs",
+                "Nature Provides",
+                "Nutragem",
+                "NutriDyn",
+                "Personalized and Compounded Nutrients",
+                "Xymogen"
+              ]
+            }
+          }
+        },
+        "testing": {
+          "name": "Testing",
+          "subcategories": {
+            "bio-energetics": {
+              "name": "Bio Energetics",
+              "products": [
+                "Energy 4 Life (Formerly NES Health)"
+              ]
+            },
+            "genetics-testing": {
+              "name": "Genetics Testing",
+              "products": [
+                "Neurobiologix"
+              ]
+            },
+            "health-tracker": {
+              "name": "Health Tracker",
+              "products": [
+                "PNO\u0112"
+              ]
+            },
+            "lab-testing": {
+              "name": "Lab Testing",
+              "products": [
+                "Diagnostic Solutions Laboratory",
+                "Genova Diagnostics",
+                "HealSoma",
+                "Vibrant Wellness"
+              ]
+            },
+            "cancer-screening": {
+              "name": "Preventive Cancer Screening",
+              "products": [
+                "Cancer Check Labs"
+              ]
+            }
+          }
+        },
+        "wearables": {
+          "name": "Wearables",
+          "subcategories": {
+            "data-analytics": {
+              "name": "Data Analytics Platform",
+              "products": [
+                "Heads Up",
+                "Theia Health"
+              ]
+            }
+          }
+        },
+        "vision": {
+          "name": "Vision",
+          "subcategories": {
+            "performance-lenses": {
+              "name": "Digital Performance Lenses",
+              "products": [
+                "MyVisionFirst"
+              ]
+            },
+            "vision-training": {
+              "name": "Virtual Vision Training",
+              "products": [
+                "ScreenFit"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "business-services": {
+      "name": "Business Services",
+      "slug": "health-business-services",
+      "specialties": {
+        "ai": {
+          "name": "AI",
+          "subcategories": {
+            "ai-platforms": {
+              "name": "AI-Powered Healthcare Platforms",
+              "products": [
+                "Bioinsights"
+              ]
+            },
+            "ai-video": {
+              "name": "AI Video Production",
+              "products": [
+                "Geffner Productions"
+              ]
+            },
+            "automation": {
+              "name": "Business Automation & Scaling",
+              "products": [
+                "Delphi",
+                "Mike Koenigs"
+              ]
+            },
+            "lead-conversion": {
+              "name": "Lead Conversion",
+              "products": [
+                "Complete Outreach LLC"
+              ]
+            },
+            "other-ai": {
+              "name": "Others in AI",
+              "products": [
+                "Conversion Central"
+              ]
+            }
+          }
+        },
+        "business-operations": {
+          "name": "Business Operations",
+          "subcategories": {
+            "crm-automation": {
+              "name": "CRM Automation",
+              "products": [
+                "DeltaRev"
+              ]
+            },
+            "marketing-referral": {
+              "name": "Marketing & Referral Systems",
+              "products": [
+                "GIFT\u00b7OLOGY Group"
+              ]
+            },
+            "messaging-strategy": {
+              "name": "Messaging Strategy for Businesses",
+              "products": [
+                "Intrigue Agency"
+              ]
+            },
+            "online-advertising": {
+              "name": "Online Advertising",
+              "products": [
+                "Microsite + CRTX"
+              ]
+            },
+            "operational-efficiency": {
+              "name": "Operational Efficiency",
+              "products": [
+                "Run Like Clockwork"
+              ]
+            },
+            "sales": {
+              "name": "Sales",
+              "products": [
+                "Closers.io"
+              ]
+            },
+            "pharmacy": {
+              "name": "Specialty Compounding Pharmacy",
+              "products": [
+                "Foothills Professional Pharmacy"
+              ]
+            }
+          }
+        },
+        "digital-marketing": {
+          "name": "Digital Marketing",
+          "subcategories": {
+            "branding": {
+              "name": "Branding",
+              "products": [
+                "Conversion Central",
+                "Greenspan Consulting",
+                "Left Right Labs",
+                "Virtuwell Balance"
+              ]
+            },
+            "client-conversions": {
+              "name": "Client Conversions",
+              "products": [
+                "New Information",
+                "Tuckdin Marketing LLC"
+              ]
+            },
+            "copywriting": {
+              "name": "Copywriting",
+              "products": [
+                "Conviction Marketing Agency",
+                "Viral Integrity Digital Marketing / Copy Agency"
+              ]
+            },
+            "graphic-design": {
+              "name": "Graphic Design",
+              "products": [
+                "Emiko Design Studio"
+              ]
+            },
+            "public-relations": {
+              "name": "Public Relations",
+              "products": [
+                "Society22 PR"
+              ]
+            },
+            "video-production": {
+              "name": "Video Production",
+              "products": [
+                "Geffner Productions"
+              ]
+            },
+            "video-testimonials": {
+              "name": "Video Testimonials",
+              "products": [
+                "Share.One"
+              ]
+            }
+          }
+        },
+        "ecommerce": {
+          "name": "eCommerce",
+          "subcategories": {
+            "ecommerce-platforms": {
+              "name": "eCommerce",
+              "products": [
+                "Alively",
+                "GetHealthy.store"
+              ]
+            }
+          }
+        },
+        "education": {
+          "name": "Education",
+          "subcategories": {
+            "hormone-therapy": {
+              "name": "Hormone Therapy Certification for Providers",
+              "products": [
+                "BHRT Training Academy"
+              ]
+            },
+            "signature-talk": {
+              "name": "Signature Talk Coaching",
+              "products": [
+                "Wise Whisper"
+              ]
+            },
+            "storytelling": {
+              "name": "Storytelling",
+              "products": [
+                "The Bo Eason Experience"
+              ]
+            },
+            "other-education": {
+              "name": "Others in Education",
+              "products": [
+                "Cynthia Garcia",
+                "Dr. Doni",
+                "KnoWEwell PBC",
+                "The Confident Clinician"
+              ]
+            }
+          }
+        },
+        "financial": {
+          "name": "Financial",
+          "subcategories": {
+            "financial-strategists": {
+              "name": "Financial Strategists",
+              "products": [
+                "Garrett Gunderson"
+              ]
+            },
+            "payment-processing": {
+              "name": "Payment Processing",
+              "products": [
+                "International Payments Solutions"
+              ]
+            },
+            "wealth-management": {
+              "name": "Wealth Management",
+              "products": [
+                "Big Life Financial"
+              ]
+            },
+            "other-financial": {
+              "name": "Others in Financial",
+              "products": [
+                "Linza Advisors Inc.",
+                "Prime Corporate Services",
+                "Rising Oak Advisory"
+              ]
+            }
+          }
+        },
+        "franchise": {
+          "name": "Franchise Services",
+          "subcategories": {
+            "iv-therapy": {
+              "name": "IV Therapy",
+              "products": [
+                "IVitamin"
+              ]
+            }
+          }
+        },
+        "fulfillment": {
+          "name": "Fulfillment",
+          "subcategories": {
+            "fulfillment-services": {
+              "name": "Fulfillment",
+              "products": [
+                "Shipfusion"
+              ]
+            }
+          }
+        },
+        "legal": {
+          "name": "Legal",
+          "subcategories": {
+            "asset-protection": {
+              "name": "Asset Protection",
+              "products": [
+                "Legally Mine LLC"
+              ]
+            },
+            "legal-templates": {
+              "name": "Legal Templates",
+              "products": [
+                "Lisa Fraley Legal Coach LLC",
+                "The AWB Firm"
+              ]
+            }
+          }
+        },
+        "podcast": {
+          "name": "Podcast",
+          "subcategories": {
+            "podcast-editing": {
+              "name": "Podcast Editing and Production",
+              "products": [
+                "Scott McFall Productions"
+              ]
+            },
+            "podcast-guesting": {
+              "name": "Podcast Guesting",
+              "products": [
+                "PodWritten"
+              ]
+            },
+            "podcast-management": {
+              "name": "Podcast Management Services",
+              "products": [
+                "McFall Podcast Productions"
+              ]
+            }
+          }
+        },
+        "practice-management": {
+          "name": "Practice Management",
+          "subcategories": {
+            "practice-management-software": {
+              "name": "Practice Management",
+              "products": [
+                "Cerbo",
+                "HIPAAMATE",
+                "Practice Better"
+              ]
+            }
+          }
+        },
+        "publishing": {
+          "name": "Publishing",
+          "subcategories": {
+            "book-publishing": {
+              "name": "Book Publishing",
+              "products": [
+                "90-Minute Books",
+                "Scribe Media"
+              ]
+            }
+          }
+        },
+        "social-media": {
+          "name": "Social Media",
+          "subcategories": {
+            "youtube": {
+              "name": "YouTube",
+              "products": [
+                "Vidfluence"
+              ]
+            }
+          }
+        },
+        "virtual-assistant": {
+          "name": "Virtual Assistant Services",
+          "subcategories": {
+            "virtual-assistant": {
+              "name": "Virtual Assistant Services",
+              "products": [
+                "REVA Global Medical",
+                "Virtual Rockstar",
+                "WeAssist.io"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "health-biz-buzz": {
+      "name": "Health Biz Buzz",
+      "slug": "health-business-products",
+      "specialties": {
+        "blog": {
+          "name": "Blog",
+          "subcategories": {
+            "health-biz-buzz-blogs": {
+              "name": "Blogs Health Biz Buzz",
+              "products": [
+                "How Smart Practitioners Are Adding $30K-$50K Annually",
+                "The Visibility Problem No One Talks About",
+                "The Quiet Revolution: How Five Companies Are Building the Future"
+              ]
+            }
+          }
+        }
+      }
+    }
+  }
+}

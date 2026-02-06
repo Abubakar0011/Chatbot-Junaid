@@ -1,0 +1,43 @@
+# Core LangChain Dependencies
+langchain
+langchain-community
+langchain-core
+langchain-openai
+langchain-groq
+langchain-text-splitters
+langgraph
+
+# Vector Store
+chromadb
+langchain-chroma
+
+# Embeddings - HuggingFace
+sentence-transformers
+langchain-huggingface
+
+# Document Loaders & Web Scraping
+beautifulsoup4
+requests
+
+# Environment and Configuration
+python-dotenv
+pyyaml
+
+# Utilities
+pydantic
+typing-extensions
+numpy
+fuzzywuzzy
+python-Levenshtein
+
+# Optional: Development & Visualization
+ipython
+ipykernel
+jupyter
+matplotlib
+pillow
+crawl4ai
+playwright
+
+# Streamlit UI
+streamlit

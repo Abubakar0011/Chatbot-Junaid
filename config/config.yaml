@@ -1,0 +1,117 @@
+# Configuration for HealthBizHub RAG Chatbot
+
+# LLM Settings
+llm:
+  model: "gpt-4o-mini"
+  temperature: 0.0
+  max_tokens: 2000  # Increased for detailed responses
+
+# Alternative LLM (Groq)
+groq:
+  model: "llama-3.1-70b-versatile"
+  temperature: 0.0
+
+# Embeddings Settings
+embeddings:
+  provider: "huggingface" # Options: "huggingface" or "openai"
+  model: "sentence-transformers/all-MiniLM-L6-v2" # HuggingFace model (384 dimensions, fast)
+  # Alternative models:
+  # "sentence-transformers/all-mpnet-base-v2" (768 dimensions, more accurate)
+  # "BAAI/bge-small-en-v1.5" (384 dimensions, good balance)
+  chunk_size: 500
+  chunk_overlap: 50
+
+# Vector Store Settings
+vector_store:
+  type: "chroma"
+  persist_directory: "./data/vector_db"
+  collection_name: "healthbizhub_docs"
+
+# Retriever Settings
+retriever:
+  search_type: "similarity"
+  k: 4 # Default number of documents to retrieve
+  # Dynamic k-value settings for query complexity
+  enable_dynamic_k: true
+  k_simple: 4 # For simple, general queries
+  k_specific: 15 # For specific business/detailed queries
+  k_comprehensive: 20 # For comprehensive/comparison queries
+  
+  # Dynamic k-value based on conversation depth
+  k_by_depth:
+    level_0: 5   # General/introductory questions
+    level_1: 10  # Category/service level questions
+    level_2: 15  # Specific service/product questions
+    level_3: 20  # Deep dive/detailed questions
+
+# Hybrid Retriever Settings
+hybrid_retriever:
+  enable: false  # Disabled - EnsembleRetriever not available in current LangChain version
+  semantic_weight: 0.7  # Weight for semantic (vector) search
+  keyword_weight: 0.3   # Weight for keyword (BM25) search
+  
+  # Dynamic weights based on query type
+  weights_by_type:
+    general: [0.8, 0.2]        # More semantic for general questions
+    category: [0.7, 0.3]       # Balanced for categories
+    specific: [0.5, 0.5]       # Equal for specific entities
+    deep_dive: [0.6, 0.4]      # Slightly more semantic
+    technical: [0.3, 0.7]      # More keyword for technical terms
+    company_name: [0.4, 0.6]   # More keyword for exact names
+
+# Conversation Memory Settings
+memory:
+  enable: true
+  max_history: 10  # Maximum number of message pairs to keep
+  summary_threshold: 5  # Summarize conversation after this many exchanges
+  enable_context_enhancement: true  # Enhance queries with conversation context
+
+# URLs to scrape
+data_sources:
+  # API endpoint to fetch all URLs dynamically
+  api_endpoint: "https://www.healthbizhub.com/api/widget/get/json/users_filename_api"
+
+  # Include blog posts and articles (data_posts section with 916 URLs)
+  include_posts: true # Set to false to only crawl users_data (148 URLs)
+
+  # Base URLs (will be merged with API URLs)
+  urls:
+    - "https://www.healthbizhub.com/"
+    - "https://www.healthbizhub.com/about/contact"
+    - "https://www.healthbizhub.com/health-business-products"
+    - "https://www.healthbizhub.com/health-business-services"
+    - "https://www.healthbizhub.com/affiliate-products"
+    - "https://www.healthbizhub.com/blog"
+    - "https://www.healthbizhub.com/supplements"
+    - "https://www.healthbizhub.com/equipment"
+    - "https://www.healthbizhub.com/digital-marketing"
+    - "https://www.healthbizhub.com/legal"
+    - "https://www.healthbizhub.com/financial"
+
+# Crawler Settings
+crawler:
+  use_api_loader: true # Use crawl4ai-based loader (better extraction)
+  follow_links: true # Follow links to discover more pages
+  max_pages: 1500 # Maximum total pages to crawl (1064 API URLs + depth 1 links)
+  max_depth: 0 # Maximum depth: 0=only API URLs, 1=API URLs + their links, 2=go deeper
+  allowed_domains:
+    - "healthbizhub.com"
+
+# Agent Settings
+agent:
+  max_iterations: 5
+  verbose: true
+  enable_rewrite: true
+  enable_grading: true
+
+# Entity Cards Settings
+cards:
+  enable: true  # Show visual cards for entities
+  max_cards: 3  # Maximum number of cards to show per response
+  show_images: true  # Display entity images/logos
+  show_ratings: true  # Display ratings if available
+
+# Logging
+logging:
+  level: "INFO"
+  format: "%(asctime)s - %(name)s - %(levelname)s - %(message)s"

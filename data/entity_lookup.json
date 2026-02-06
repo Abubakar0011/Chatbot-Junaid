@@ -1,0 +1,2283 @@
+{
+  "auro-wellness": {
+    "name": "Auro Wellness",
+    "category": "affiliate-products",
+    "url": "https://www.healthbizhub.com/affiliate-products/auro-wellness",
+    "image": "/pictures/profile/pimage-78-201-photo.png",
+    "specialty": "body-optimization",
+    "subcategory": "skincare",
+    "tags": [
+      "Affiliate Products",
+      "Body Optimization",
+      "Skincare"
+    ]
+  },
+  "bioniq": {
+    "name": "Bioniq",
+    "category": "affiliate-products",
+    "url": "https://www.healthbizhub.com/affiliate-products/bioniq",
+    "image": "/pictures/profile/pimage-183-176-photo.jpg",
+    "specialty": "supplements",
+    "subcategory": "specialty-supplements",
+    "tags": [
+      "Affiliate Products",
+      "Supplements",
+      "Specialty Supplements"
+    ]
+  },
+  "biotics-research": {
+    "name": "Biotics Research",
+    "category": "affiliate-products",
+    "url": "https://www.healthbizhub.com/affiliate-products/biotics-research",
+    "image": "/pictures/profile/pimage-171-96-photo.png",
+    "specialty": "supplements",
+    "subcategory": "specialty-supplements",
+    "tags": [
+      "Affiliate Products",
+      "Supplements",
+      "Specialty Supplements"
+    ]
+  },
+  "bwh-labs": {
+    "name": "BWH Labs",
+    "category": "affiliate-products",
+    "url": "https://www.healthbizhub.com/affiliate-products/bwh-labs",
+    "image": "/pictures/profile/pimage-152-60-photo.jpg",
+    "specialty": "supplements",
+    "subcategory": "white-label-supplements",
+    "tags": [
+      "Affiliate Products",
+      "Supplements",
+      "White Label Supplements"
+    ]
+  },
+  "calroy-health-sciences": {
+    "name": "Calroy Health Sciences",
+    "category": "affiliate-products",
+    "url": "https://www.healthbizhub.com/affiliate-products/calroy-health-sciences",
+    "image": "/pictures/profile/pimage-164-349-photo.png",
+    "specialty": "supplements",
+    "subcategory": "specialty-supplements",
+    "tags": [
+      "Affiliate Products",
+      "Supplements",
+      "Specialty Supplements"
+    ]
+  },
+  "cancer-check-labs": {
+    "name": "Cancer Check Labs",
+    "category": "affiliate-products",
+    "url": "https://www.healthbizhub.com/affiliate-products/cancer-check-labs",
+    "image": "/pictures/profile/pimage-155-486-photo.png",
+    "specialty": "testing",
+    "subcategory": "cancer-screening",
+    "tags": [
+      "Affiliate Products",
+      "Testing",
+      "Preventive Cancer Screening"
+    ]
+  },
+  "energy-4-life-formerly-nes-health": {
+    "name": "Energy 4 Life (Formerly NES Health)",
+    "category": "affiliate-products",
+    "url": "https://www.healthbizhub.com/affiliate-products/energy-4-life-formerly-nes-health",
+    "image": "/pictures/profile/pimage-178-236-photo.png",
+    "specialty": "testing",
+    "subcategory": "bio-energetics",
+    "tags": [
+      "Affiliate Products",
+      "Testing",
+      "Bio Energetics"
+    ]
+  },
+  "ideal-living-air-doctor": {
+    "name": "Ideal Living - Air Doctor",
+    "category": "affiliate-products",
+    "url": "https://www.healthbizhub.com/affiliate-products/ideal-living-air-doctor",
+    "image": "/pictures/profile/pimage-131-378-photo.png",
+    "specialty": "air-purification",
+    "subcategory": "air-purifiers",
+    "tags": [
+      "Affiliate Products",
+      "Air Purification",
+      "Air Purifiers"
+    ]
+  },
+  "ideal-living-aquatru": {
+    "name": "Ideal Living - AquaTru",
+    "category": "affiliate-products",
+    "url": "https://www.healthbizhub.com/affiliate-products/ideal-living-aquatru",
+    "image": "/pictures/profile/pimage-132-460-photo.png",
+    "specialty": "equipment",
+    "subcategory": "water-purifiers",
+    "tags": [
+      "Affiliate Products",
+      "Equipment",
+      "Water Purifiers"
+    ]
+  },
+  "inbody": {
+    "name": "InBody",
+    "category": "affiliate-products",
+    "url": "https://www.healthbizhub.com/affiliate-products/inbody",
+    "image": "/pictures/profile/pimage-59-367-photo.png",
+    "specialty": "equipment",
+    "subcategory": "body-composition",
+    "tags": [
+      "Affiliate Products",
+      "Equipment",
+      "Body Composition"
+    ]
+  },
+  "kleos-klea": {
+    "name": "KLEOS KLEA",
+    "category": "affiliate-products",
+    "url": "https://www.healthbizhub.com/affiliate-products/kleos-klea",
+    "image": "/pictures/profile/pimage-162-314-photo.png",
+    "specialty": "body-optimization",
+    "subcategory": "skincare",
+    "tags": [
+      "Affiliate Products",
+      "Body Optimization",
+      "Skincare"
+    ]
+  },
+  "mitolux-llc": {
+    "name": "Mitolux LLC",
+    "category": "affiliate-products",
+    "url": "https://www.healthbizhub.com/affiliate-products/mitolux-llc",
+    "image": "/pictures/profile/pimage-184-46-photo.jpg",
+    "specialty": "body-optimization",
+    "subcategory": "led-light-therapy",
+    "tags": [
+      "Affiliate Products",
+      "Body Optimization",
+      "LED Light Therapy"
+    ]
+  },
+  "myvitalc": {
+    "name": "MyVitalC",
+    "category": "affiliate-products",
+    "url": "https://www.healthbizhub.com/affiliate-products/myvitalc",
+    "image": "/pictures/profile/pimage-93-377-photo.png",
+    "specialty": "supplements",
+    "subcategory": "specialty-supplements",
+    "tags": [
+      "Affiliate Products",
+      "Supplements",
+      "Specialty Supplements"
+    ]
+  },
+  "neurobiologix": {
+    "name": "Neurobiologix",
+    "category": "affiliate-products",
+    "url": "https://www.healthbizhub.com/affiliate-products/neurobiologix",
+    "image": "/pictures/profile/pimage-97-159-photo.png",
+    "specialty": "testing",
+    "subcategory": "genetics-testing",
+    "tags": [
+      "Affiliate Products",
+      "Testing",
+      "Genetics Testing"
+    ]
+  },
+  "nutridyn": {
+    "name": "NutriDyn",
+    "category": "affiliate-products",
+    "url": "https://www.healthbizhub.com/affiliate-products/nutridyn",
+    "image": "/pictures/profile/pimage-94-456-photo.png",
+    "specialty": "supplements",
+    "subcategory": "white-label-supplements",
+    "tags": [
+      "Affiliate Products",
+      "Supplements",
+      "White Label Supplements"
+    ]
+  },
+  "nuzest-usa": {
+    "name": "Nuzest USA",
+    "category": "affiliate-products",
+    "url": "https://www.healthbizhub.com/affiliate-products/nuzest-usa",
+    "image": "/pictures/profile/pimage-17-33-photo.png",
+    "specialty": "supplements",
+    "subcategory": "specialty-supplements",
+    "tags": [
+      "Affiliate Products",
+      "Supplements",
+      "Specialty Supplements"
+    ]
+  },
+  "performance-health-systems-power-plate": {
+    "name": "Performance Health Systems (Power Plate)",
+    "category": "affiliate-products",
+    "url": "https://www.healthbizhub.com/affiliate-products/performance-health-systems-power-plate",
+    "image": "/pictures/profile/pimage-163-257-photo.png",
+    "specialty": "equipment",
+    "subcategory": "bone-density",
+    "tags": [
+      "Affiliate Products",
+      "Equipment",
+      "Bone Density"
+    ]
+  },
+  "qualia-life-sciences": {
+    "name": "Qualia Life Sciences",
+    "category": "affiliate-products",
+    "url": "https://www.healthbizhub.com/affiliate-products/qualia-life-sciences",
+    "image": "/pictures/profile/pimage-156-470-photo.png",
+    "specialty": "supplements",
+    "subcategory": "specialty-supplements",
+    "tags": [
+      "Affiliate Products",
+      "Supplements",
+      "Specialty Supplements"
+    ]
+  },
+  "reignite-wellness-by-jj-virgin": {
+    "name": "Reignite Wellness by JJ Virgin",
+    "category": "affiliate-products",
+    "url": "https://www.healthbizhub.com/affiliate-products/reignite-wellness-by-jj-virgin",
+    "image": "/pictures/profile/pimage-141-496-photo.png",
+    "specialty": "supplements",
+    "subcategory": "specialty-supplements",
+    "tags": [
+      "Affiliate Products",
+      "Supplements",
+      "Specialty Supplements"
+    ]
+  },
+  "rootless": {
+    "name": "Rootless",
+    "category": "affiliate-products",
+    "url": "https://www.healthbizhub.com/affiliate-products/rootless",
+    "image": "/pictures/profile/pimage-74-325-photo.png",
+    "specialty": "supplements",
+    "subcategory": "specialty-supplements",
+    "tags": [
+      "Affiliate Products",
+      "Supplements",
+      "Specialty Supplements"
+    ]
+  },
+  "stemwave": {
+    "name": "StemWave",
+    "category": "affiliate-products",
+    "url": "https://www.healthbizhub.com/affiliate-products/stemwave",
+    "image": "/pictures/profile/pimage-165-208-photo.png",
+    "specialty": "equipment",
+    "subcategory": "shock-wave-therapy",
+    "tags": [
+      "Affiliate Products",
+      "Equipment",
+      "Shock Wave Therapy"
+    ]
+  },
+  "sunlighten": {
+    "name": "Sunlighten",
+    "category": "affiliate-products",
+    "url": "https://www.healthbizhub.com/affiliate-products/sunlighten",
+    "image": "/pictures/profile/pimage-70-38-photo.png",
+    "specialty": "equipment",
+    "subcategory": "infrared-saunas",
+    "tags": [
+      "Affiliate Products",
+      "Equipment",
+      "Infrared Saunas"
+    ]
+  },
+  "true-cellular-formulas": {
+    "name": "True Cellular Formulas",
+    "category": "affiliate-products",
+    "url": "https://www.healthbizhub.com/affiliate-products/true-cellular-formulas",
+    "image": "/pictures/profile/pimage-172-316-photo.png",
+    "specialty": "supplements",
+    "subcategory": "specialty-supplements",
+    "tags": [
+      "Affiliate Products",
+      "Supplements",
+      "Specialty Supplements"
+    ]
+  },
+  "vibrant-wellness": {
+    "name": "Vibrant Wellness",
+    "category": "affiliate-products",
+    "url": "https://www.healthbizhub.com/affiliate-products/vibrant-wellness",
+    "image": "/pictures/profile/pimage-148-213-photo.png",
+    "specialty": "testing",
+    "subcategory": "lab-testing",
+    "tags": [
+      "Affiliate Products",
+      "Testing",
+      "Lab Testing"
+    ]
+  },
+  "wasabi-method-llc": {
+    "name": "Wasabi Method LLC",
+    "category": "affiliate-products",
+    "url": "https://www.healthbizhub.com/affiliate-products/wasabi-method-llc",
+    "image": "/pictures/profile/pimage-82-438-photo.png",
+    "specialty": "equipment",
+    "subcategory": "shock-wave-therapy",
+    "tags": [
+      "Affiliate Products",
+      "Equipment",
+      "Shock Wave Therapy"
+    ]
+  },
+  "zero-gravity": {
+    "name": "Zero Gravity",
+    "category": "affiliate-products",
+    "url": "https://www.healthbizhub.com/affiliate-products/zero-gravity",
+    "image": "/pictures/profile/pimage-158-108-photo.png",
+    "specialty": "body-optimization",
+    "subcategory": "led-light-therapy",
+    "tags": [
+      "Affiliate Products",
+      "Body Optimization",
+      "LED Light Therapy"
+    ]
+  },
+  "a-year-of-transformation": {
+    "name": "A Year Of Transformation",
+    "category": "other",
+    "url": "https://www.healthbizhub.com/health-business-products/a-year-of-transformation",
+    "image": null
+  },
+  "advanced-allergy-therapeutics": {
+    "name": "Advanced Allergy Therapeutics",
+    "category": "affiliate-products",
+    "url": "https://www.healthbizhub.com/health-business-products/advanced-allergy-therapeutics",
+    "image": "/pictures/profile/pimage-35-434-photo.png",
+    "specialty": "equipment",
+    "subcategory": "allergy-relief",
+    "tags": [
+      "Affiliate Products",
+      "Equipment",
+      "Allergy Relief"
+    ]
+  },
+  "axolt": {
+    "name": "Axolt",
+    "category": "affiliate-products",
+    "url": "https://www.healthbizhub.com/health-business-products/axolt",
+    "image": "/pictures/profile/pimage-142-83-photo.jpg",
+    "specialty": "supplements",
+    "subcategory": "specialty-supplements",
+    "tags": [
+      "Affiliate Products",
+      "Supplements",
+      "Specialty Supplements"
+    ]
+  },
+  "berkeley-life": {
+    "name": "Berkeley Life",
+    "category": "affiliate-products",
+    "url": "https://www.healthbizhub.com/health-business-products/berkeley-life",
+    "image": "/pictures/profile/pimage-45-62-photo.png",
+    "specialty": "supplements",
+    "subcategory": "specialty-supplements",
+    "tags": [
+      "Affiliate Products",
+      "Supplements",
+      "Specialty Supplements"
+    ]
+  },
+  "bioharvest-sciences": {
+    "name": "Bioharvest Sciences",
+    "category": "affiliate-products",
+    "url": "https://www.healthbizhub.com/health-business-products/bioharvest-sciences",
+    "image": "/pictures/profile/pimage-76-94-photo.png",
+    "specialty": "supplements",
+    "subcategory": "specialty-supplements",
+    "tags": [
+      "Affiliate Products",
+      "Supplements",
+      "Specialty Supplements"
+    ]
+  },
+  "bubs-naturals": {
+    "name": "BUBS Naturals",
+    "category": "affiliate-products",
+    "url": "https://www.healthbizhub.com/health-business-products/bubs-naturals",
+    "image": "/pictures/profile/pimage-81-461-photo.jpg",
+    "specialty": "supplements",
+    "subcategory": "specialty-supplements",
+    "tags": [
+      "Affiliate Products",
+      "Supplements",
+      "Specialty Supplements"
+    ]
+  },
+  "calocurb": {
+    "name": "Calocurb",
+    "category": "affiliate-products",
+    "url": "https://www.healthbizhub.com/health-business-products/calocurb",
+    "image": "/pictures/profile/pimage-69-183-photo.png",
+    "specialty": "supplements",
+    "subcategory": "specialty-supplements",
+    "tags": [
+      "Affiliate Products",
+      "Supplements",
+      "Specialty Supplements"
+    ]
+  },
+  "carnivore-snax": {
+    "name": "Carnivore Snax",
+    "category": "affiliate-products",
+    "url": "https://www.healthbizhub.com/health-business-products/carnivore-snax",
+    "image": "/pictures/profile/pimage-150-334-photo.png",
+    "specialty": "food-nutrition",
+    "subcategory": "protein",
+    "tags": [
+      "Affiliate Products",
+      "Food and Nutrition",
+      "On the Go Protein"
+    ]
+  },
+  "castle-hill-foods-inc": {
+    "name": "healthbizhub.com",
+    "category": "other",
+    "url": "https://www.healthbizhub.com/health-business-products/castle-hill-foods-inc",
+    "image": null
+  },
+  "diagnostic-solutions-laboratory": {
+    "name": "Diagnostic Solutions Laboratory",
+    "category": "affiliate-products",
+    "url": "https://www.healthbizhub.com/health-business-products/diagnostic-solutions-laboratory",
+    "image": "/pictures/profile/pimage-44-154-photo.png",
+    "specialty": "testing",
+    "subcategory": "lab-testing",
+    "tags": [
+      "Affiliate Products",
+      "Testing",
+      "Lab Testing"
+    ]
+  },
+  "dry-farm-wines": {
+    "name": "Dry Farm Wines",
+    "category": "affiliate-products",
+    "url": "https://www.healthbizhub.com/health-business-products/dry-farm-wines",
+    "image": "/pictures/profile/pimage-84-4-photo.png",
+    "specialty": "food-nutrition",
+    "subcategory": "clean-wines",
+    "tags": [
+      "Affiliate Products",
+      "Food and Nutrition",
+      "Clean Wines"
+    ]
+  },
+  "echo-water": {
+    "name": "Echo Water",
+    "category": "affiliate-products",
+    "url": "https://www.healthbizhub.com/health-business-products/echo-water",
+    "image": null,
+    "specialty": "food-nutrition",
+    "subcategory": "hydrogen-water",
+    "tags": [
+      "Affiliate Products",
+      "Food and Nutrition",
+      "Hydrogen Water"
+    ]
+  },
+  "equilife-health-solutions": {
+    "name": "EquiLife Health Solutions",
+    "category": "other",
+    "url": "https://www.healthbizhub.com/health-business-products/equilife-health-solutions",
+    "image": null
+  },
+  "genova-diagnostics": {
+    "name": "Genova Diagnostics",
+    "category": "affiliate-products",
+    "url": "https://www.healthbizhub.com/health-business-products/genova-diagnostics",
+    "image": "/pictures/profile/pimage-31-423-photo.png",
+    "specialty": "testing",
+    "subcategory": "lab-testing",
+    "tags": [
+      "Affiliate Products",
+      "Testing",
+      "Lab Testing"
+    ]
+  },
+  "gupta-program": {
+    "name": "Gupta Program",
+    "category": "affiliate-products",
+    "url": "https://www.healthbizhub.com/health-business-products/gupta-program",
+    "image": "/pictures/profile/pimage-104-459-photo.png",
+    "specialty": "body-optimization",
+    "subcategory": "brain-retraining",
+    "tags": [
+      "Affiliate Products",
+      "Body Optimization",
+      "Brain Retraining"
+    ]
+  },
+  "heads-up": {
+    "name": "Heads Up",
+    "category": "affiliate-products",
+    "url": "https://www.healthbizhub.com/health-business-products/heads-up",
+    "image": "/pictures/profile/pimage-161-209-photo.png",
+    "specialty": "wearables",
+    "subcategory": "data-analytics",
+    "tags": [
+      "Affiliate Products",
+      "Wearables",
+      "Data Analytics Platform"
+    ]
+  },
+  "healthgevity": {
+    "name": "Healthgevity",
+    "category": "affiliate-products",
+    "url": "https://www.healthbizhub.com/health-business-products/healthgevity",
+    "image": "/pictures/profile/pimage-98-159-photo.png",
+    "specialty": "supplements",
+    "subcategory": "specialty-supplements",
+    "tags": [
+      "Affiliate Products",
+      "Supplements",
+      "Specialty Supplements"
+    ]
+  },
+  "jaspr": {
+    "name": "Jaspr",
+    "category": "affiliate-products",
+    "url": "https://www.healthbizhub.com/health-business-products/jaspr",
+    "image": "/pictures/profile/pimage-55-490-photo.png",
+    "specialty": "air-purification",
+    "subcategory": "air-purifiers",
+    "tags": [
+      "Affiliate Products",
+      "Air Purification",
+      "Air Purifiers"
+    ]
+  },
+  "kasandrinos-international": {
+    "name": "Kasandrinos International",
+    "category": "affiliate-products",
+    "url": "https://www.healthbizhub.com/health-business-products/kasandrinos-international",
+    "image": "/pictures/profile/pimage-111-224-photo.png",
+    "specialty": "food-nutrition",
+    "subcategory": "olive-oil",
+    "tags": [
+      "Affiliate Products",
+      "Food and Nutrition",
+      "Organic Extra Virgin Oil"
+    ]
+  },
+  "kineon-inc": {
+    "name": "Kineon Inc.",
+    "category": "affiliate-products",
+    "url": "https://www.healthbizhub.com/health-business-products/kineon-inc",
+    "image": "/pictures/profile/pimage-181-241-photo.png",
+    "specialty": "equipment",
+    "subcategory": "red-light-therapy",
+    "tags": [
+      "Affiliate Products",
+      "Equipment",
+      "Red Light Therapy"
+    ]
+  },
+  "medella-health-limited": {
+    "name": "Medella Health Limited",
+    "category": "affiliate-products",
+    "url": "https://www.healthbizhub.com/health-business-products/medella-health-limited",
+    "image": "/pictures/profile/pimage-80-225-photo.png",
+    "specialty": "equipment",
+    "subcategory": "lymphatic-drainage",
+    "tags": [
+      "Affiliate Products",
+      "Equipment",
+      "Lymphatic Drainage Solutions"
+    ]
+  },
+  "mindbody-matrix-hydrogen-rich-water": {
+    "name": "Mindbody Matrix Hydrogen Rich Water",
+    "category": "affiliate-products",
+    "url": "https://www.healthbizhub.com/health-business-products/mindbody-matrix-hydrogen-rich-water",
+    "image": "/pictures/profile/pimage-53-186-photo.jpg",
+    "specialty": "food-nutrition",
+    "subcategory": "hydrogen-water",
+    "tags": [
+      "Affiliate Products",
+      "Food and Nutrition",
+      "Hydrogen Water"
+    ]
+  },
+  "muse": {
+    "name": "Muse",
+    "category": "affiliate-products",
+    "url": "https://www.healthbizhub.com/health-business-products/muse",
+    "image": "/pictures/profile/pimage-113-433-photo.jpg",
+    "specialty": "equipment",
+    "subcategory": "brain-health",
+    "tags": [
+      "Affiliate Products",
+      "Equipment",
+      "Brain Health"
+    ]
+  },
+  "myos-md": {
+    "name": "MYOS MD",
+    "category": "affiliate-products",
+    "url": "https://www.healthbizhub.com/health-business-products/myos-md",
+    "image": "/pictures/profile/pimage-149-227-photo.png",
+    "specialty": "supplements",
+    "subcategory": "specialty-supplements",
+    "tags": [
+      "Affiliate Products",
+      "Supplements",
+      "Specialty Supplements"
+    ]
+  },
+  "myvisionfirst": {
+    "name": "MyVisionFirst",
+    "category": "affiliate-products",
+    "url": "https://www.healthbizhub.com/health-business-products/myvisionfirst",
+    "image": "/pictures/profile/pimage-139-261-photo.png",
+    "specialty": "vision",
+    "subcategory": "performance-lenses",
+    "tags": [
+      "Affiliate Products",
+      "Vision",
+      "Digital Performance Lenses"
+    ]
+  },
+  "natural-health-products-llc": {
+    "name": "Natural Health Products LLC",
+    "category": "affiliate-products",
+    "url": "https://www.healthbizhub.com/health-business-products/natural-health-products-llc",
+    "image": "/pictures/profile/pimage-52-123-photo.jpg",
+    "specialty": "supplements",
+    "subcategory": "specialty-supplements",
+    "tags": [
+      "Affiliate Products",
+      "Supplements",
+      "Specialty Supplements"
+    ]
+  },
+  "nature-provides": {
+    "name": "Nature Provides",
+    "category": "affiliate-products",
+    "url": "https://www.healthbizhub.com/health-business-products/nature-provides",
+    "image": "/pictures/profile/pimage-96-107-photo.png",
+    "specialty": "supplements",
+    "subcategory": "white-label-supplements",
+    "tags": [
+      "Affiliate Products",
+      "Supplements",
+      "White Label Supplements"
+    ]
+  },
+  "nutragem": {
+    "name": "Nutragem",
+    "category": "affiliate-products",
+    "url": "https://www.healthbizhub.com/health-business-products/nutragem",
+    "image": "/pictures/profile/pimage-103-359-photo.png",
+    "specialty": "supplements",
+    "subcategory": "white-label-supplements",
+    "tags": [
+      "Affiliate Products",
+      "Supplements",
+      "White Label Supplements"
+    ]
+  },
+  "orasana": {
+    "name": "Orasana",
+    "category": "affiliate-products",
+    "url": "https://www.healthbizhub.com/health-business-products/orasana",
+    "image": "/pictures/profile/pimage-15-472-photo.png",
+    "specialty": "supplements",
+    "subcategory": "specialty-supplements",
+    "tags": [
+      "Affiliate Products",
+      "Supplements",
+      "Specialty Supplements"
+    ]
+  },
+  "personalized-and-compounded-nutrients": {
+    "name": "Personalized and Compounded Nutrients",
+    "category": "affiliate-products",
+    "url": "https://www.healthbizhub.com/health-business-products/personalized-and-compounded-nutrients",
+    "image": "/pictures/profile/pimage-107-4-photo.png",
+    "specialty": "supplements",
+    "subcategory": "white-label-supplements",
+    "tags": [
+      "Affiliate Products",
+      "Supplements",
+      "White Label Supplements"
+    ]
+  },
+  "pnoc493": {
+    "name": "PNO\u0112",
+    "category": "affiliate-products",
+    "url": "https://www.healthbizhub.com/health-business-products/pno%C4%93",
+    "image": "/pictures/profile/pimage-99-224-photo.png",
+    "specialty": "testing",
+    "subcategory": "health-tracker",
+    "tags": [
+      "Affiliate Products",
+      "Testing",
+      "Health Tracker"
+    ]
+  },
+  "power-wearhouse": {
+    "name": "Power WearHouse",
+    "category": "affiliate-products",
+    "url": "https://www.healthbizhub.com/health-business-products/power-wearhouse",
+    "image": "/pictures/profile/pimage-18-280-photo.jpg",
+    "specialty": "equipment",
+    "subcategory": "fitness-equipment",
+    "tags": [
+      "Affiliate Products",
+      "Equipment",
+      "Fitness Equipment"
+    ]
+  },
+  "purity-coffee": {
+    "name": "Purity Coffee",
+    "category": "affiliate-products",
+    "url": "https://www.healthbizhub.com/health-business-products/purity-coffee",
+    "image": "/pictures/profile/pimage-54-173-photo.png",
+    "specialty": "food-nutrition",
+    "subcategory": "coffee",
+    "tags": [
+      "Affiliate Products",
+      "Food and Nutrition",
+      "Coffee"
+    ]
+  },
+  "queen-of-the-thrones": {
+    "name": "Queen of the Thrones",
+    "category": "affiliate-products",
+    "url": "https://www.healthbizhub.com/health-business-products/queen-of-the-thrones",
+    "image": "/pictures/profile/pimage-58-272-photo.png",
+    "specialty": "body-optimization",
+    "subcategory": "other-optimization",
+    "tags": [
+      "Affiliate Products",
+      "Body Optimization",
+      "Others in Body Optimization"
+    ]
+  },
+  "recharge-health-as": {
+    "name": "Recharge Health AS",
+    "category": "affiliate-products",
+    "url": "https://www.healthbizhub.com/health-business-products/recharge-health-as",
+    "image": "/pictures/profile/pimage-110-178-photo.png",
+    "specialty": "body-optimization",
+    "subcategory": "infrared",
+    "tags": [
+      "Affiliate Products",
+      "Body Optimization",
+      "Infrared"
+    ]
+  },
+  "relax-saunas": {
+    "name": "Relax Saunas",
+    "category": "affiliate-products",
+    "url": "https://www.healthbizhub.com/health-business-products/relax-saunas",
+    "image": "/pictures/profile/pimage-127-127-photo.jpeg",
+    "specialty": "equipment",
+    "subcategory": "infrared-saunas",
+    "tags": [
+      "Affiliate Products",
+      "Equipment",
+      "Infrared Saunas"
+    ]
+  },
+  "rewind-greens": {
+    "name": "Rewind Greens",
+    "category": "other",
+    "url": "https://www.healthbizhub.com/health-business-products/rewind-greens",
+    "image": "/pictures/profile/pimage-50-226-photo.png"
+  },
+  "rxsugar": {
+    "name": "RxSugar",
+    "category": "affiliate-products",
+    "url": "https://www.healthbizhub.com/health-business-products/rxsugar",
+    "image": "/pictures/profile/pimage-37-118-photo.png",
+    "specialty": "food-nutrition",
+    "subcategory": "other-food",
+    "tags": [
+      "Affiliate Products",
+      "Food and Nutrition",
+      "Others in Food and Nutrition"
+    ]
+  },
+  "screenfit": {
+    "name": "ScreenFit",
+    "category": "affiliate-products",
+    "url": "https://www.healthbizhub.com/health-business-products/screenfit",
+    "image": "/pictures/profile/pimage-140-127-photo.png",
+    "specialty": "vision",
+    "subcategory": "vision-training",
+    "tags": [
+      "Affiliate Products",
+      "Vision",
+      "Virtual Vision Training"
+    ]
+  },
+  "that-clean-life": {
+    "name": "That Clean Life",
+    "category": "affiliate-products",
+    "url": "https://www.healthbizhub.com/health-business-products/that-clean-life",
+    "image": "/pictures/profile/pimage-145-4-photo.png",
+    "specialty": "food-nutrition",
+    "subcategory": "meal-plans",
+    "tags": [
+      "Affiliate Products",
+      "Food and Nutrition",
+      "Personalized Meal Plans for Clients"
+    ]
+  },
+  "the-natural-law": {
+    "name": "The Natural Law",
+    "category": "other",
+    "url": "https://www.healthbizhub.com/health-business-products/the-natural-law",
+    "image": null
+  },
+  "the-original-crockpet-diet-inc": {
+    "name": "The Original Crockpet Diet Inc.",
+    "category": "affiliate-products",
+    "url": "https://www.healthbizhub.com/health-business-products/the-original-crockpet-diet-inc",
+    "image": "/pictures/profile/pimage-40-0-photo.jpg",
+    "specialty": "pets",
+    "subcategory": "pet-food",
+    "tags": [
+      "Affiliate Products",
+      "Pets",
+      "Pet Food"
+    ]
+  },
+  "theia-health": {
+    "name": "Theia Health",
+    "category": "affiliate-products",
+    "url": "https://www.healthbizhub.com/health-business-products/theia-health",
+    "image": "/pictures/profile/pimage-51-26-photo.jpg",
+    "specialty": "wearables",
+    "subcategory": "data-analytics",
+    "tags": [
+      "Affiliate Products",
+      "Wearables",
+      "Data Analytics Platform"
+    ]
+  },
+  "timeline": {
+    "name": "Timeline",
+    "category": "affiliate-products",
+    "url": "https://www.healthbizhub.com/health-business-products/timeline",
+    "image": "/pictures/profile/pimage-101-391-photo.png",
+    "specialty": "supplements",
+    "subcategory": "specialty-supplements",
+    "tags": [
+      "Affiliate Products",
+      "Supplements",
+      "Specialty Supplements"
+    ]
+  },
+  "touchstone-essentials": {
+    "name": "Touchstone Essentials",
+    "category": "affiliate-products",
+    "url": "https://www.healthbizhub.com/health-business-products/touchstone-essentials",
+    "image": "/pictures/profile/pimage-43-119-photo.png",
+    "specialty": "supplements",
+    "subcategory": "specialty-supplements",
+    "tags": [
+      "Affiliate Products",
+      "Supplements",
+      "Specialty Supplements"
+    ]
+  },
+  "upgraded-formulas": {
+    "name": "Upgraded Formulas",
+    "category": "affiliate-products",
+    "url": "https://www.healthbizhub.com/health-business-products/upgraded-formulas",
+    "image": "/pictures/profile/pimage-21-320-photo.png",
+    "specialty": "supplements",
+    "subcategory": "specialty-supplements",
+    "tags": [
+      "Affiliate Products",
+      "Supplements",
+      "Specialty Supplements"
+    ]
+  },
+  "vibrant-blue-oils": {
+    "name": "Vibrant Blue Oils",
+    "category": "affiliate-products",
+    "url": "https://www.healthbizhub.com/health-business-products/vibrant-blue-oils",
+    "image": "/pictures/profile/pimage-87-465-photo.png",
+    "specialty": "body-optimization",
+    "subcategory": "essential-oils",
+    "tags": [
+      "Affiliate Products",
+      "Body Optimization",
+      "Essential Oils"
+    ]
+  },
+  "vitaboom": {
+    "name": "Vitaboom",
+    "category": "affiliate-products",
+    "url": "https://www.healthbizhub.com/health-business-products/vitaboom",
+    "image": "/pictures/profile/pimage-100-295-photo.png",
+    "specialty": "supplements",
+    "subcategory": "specialty-supplements",
+    "tags": [
+      "Affiliate Products",
+      "Supplements",
+      "Specialty Supplements"
+    ]
+  },
+  "wellnesse": {
+    "name": "Wellnesse",
+    "category": "affiliate-products",
+    "url": "https://www.healthbizhub.com/health-business-products/wellnesse",
+    "image": null,
+    "specialty": "body-optimization",
+    "subcategory": "skincare",
+    "tags": [
+      "Affiliate Products",
+      "Body Optimization",
+      "Skincare"
+    ]
+  },
+  "wonderfeel-biosciences": {
+    "name": "Wonderfeel Biosciences",
+    "category": "affiliate-products",
+    "url": "https://www.healthbizhub.com/promotional-offers/wonderfeel-biosciences",
+    "image": null,
+    "specialty": "supplements",
+    "subcategory": "specialty-supplements",
+    "tags": [
+      "Affiliate Products",
+      "Supplements",
+      "Specialty Supplements"
+    ]
+  },
+  "xymogen": {
+    "name": "Xymogen",
+    "category": "affiliate-products",
+    "url": "https://www.healthbizhub.com/health-business-products/xymogen",
+    "image": "/pictures/profile/pimage-73-500-photo.png",
+    "specialty": "supplements",
+    "subcategory": "white-label-supplements",
+    "tags": [
+      "Affiliate Products",
+      "Supplements",
+      "White Label Supplements"
+    ]
+  },
+  "90-minute-books": {
+    "name": "90-Minute Books - Business Services",
+    "category": "business-services",
+    "url": "https://www.healthbizhub.com/health-business-services/90-minute-books",
+    "image": "/pictures/profile/pimage-121-27-photo.png",
+    "specialty": "publishing",
+    "subcategory": "book-publishing",
+    "tags": [
+      "Business Services",
+      "Publishing",
+      "Book Publishing"
+    ]
+  },
+  "adoutreach": {
+    "name": "AdOutreach - Business Services",
+    "category": "business-services",
+    "url": "https://www.healthbizhub.com/health-business-services/adoutreach",
+    "image": null,
+    "specialty": "ai",
+    "subcategory": "lead-conversion",
+    "tags": [
+      "Business Services",
+      "AI",
+      "Lead Conversion"
+    ]
+  },
+  "alively": {
+    "name": "Alively - Business Services",
+    "category": "business-services",
+    "url": "https://www.healthbizhub.com/health-business-services/alively",
+    "image": "/pictures/profile/pimage-117-50-photo.png",
+    "specialty": "ecommerce",
+    "subcategory": "ecommerce-platforms",
+    "tags": [
+      "Business Services",
+      "eCommerce",
+      "eCommerce"
+    ]
+  },
+  "bhrt-training-academy": {
+    "name": "BHRT Training Academy - Business Services",
+    "category": "business-services",
+    "url": "https://www.healthbizhub.com/health-business-services/bhrt-training-academy",
+    "image": "/pictures/profile/pimage-160-5-photo.png",
+    "specialty": "education",
+    "subcategory": "hormone-therapy",
+    "tags": [
+      "Business Services",
+      "Education",
+      "Hormone Therapy Certification for Providers"
+    ]
+  },
+  "big-life-financial": {
+    "name": "Big Life Financial - Business Services",
+    "category": "business-services",
+    "url": "https://www.healthbizhub.com/health-business-services/big-life-financial",
+    "image": "/pictures/profile/pimage-60-285-photo.png",
+    "specialty": "financial",
+    "subcategory": "wealth-management",
+    "tags": [
+      "Business Services",
+      "Financial",
+      "Wealth Management"
+    ]
+  },
+  "bioinsights": {
+    "name": "Bioinsights - Business Services",
+    "category": "business-services",
+    "url": "https://www.healthbizhub.com/health-business-services/bioinsights",
+    "image": "/pictures/profile/pimage-130-240-photo.png",
+    "specialty": "ai",
+    "subcategory": "ai-platforms",
+    "tags": [
+      "Business Services",
+      "AI",
+      "AI-Powered Healthcare Platforms"
+    ]
+  },
+  "brand-better": {
+    "name": "Brand Better - Business Services",
+    "category": "services",
+    "url": "https://www.healthbizhub.com/health-business-services/brand-better",
+    "image": null
+  },
+  "carolina-integrative-medicine": {
+    "name": "Carolina Integrative Medicine - Business Services",
+    "category": "services",
+    "url": "https://www.healthbizhub.com/health-business-services/carolina-integrative-medicine",
+    "image": null
+  },
+  "cerbo": {
+    "name": "healthbizhub.com",
+    "category": "services",
+    "url": "https://www.healthbizhub.com/health-business-services/cerbo",
+    "image": null
+  },
+  "closers-io": {
+    "name": "Closers.io - Business Services",
+    "category": "business-services",
+    "url": "https://www.healthbizhub.com/health-business-services/closers-io",
+    "image": "/pictures/profile/pimage-119-155-photo.png",
+    "specialty": "business-operations",
+    "subcategory": "sales",
+    "tags": [
+      "Business Services",
+      "Business Operations",
+      "Sales"
+    ]
+  },
+  "complete-outreach-llc": {
+    "name": "Complete Outreach LLC - Business Services",
+    "category": "business-services",
+    "url": "https://www.healthbizhub.com/health-business-services/complete-outreach-llc",
+    "image": "/pictures/profile/pimage-157-356-photo.png",
+    "specialty": "ai",
+    "subcategory": "lead-conversion",
+    "tags": [
+      "Business Services",
+      "AI",
+      "Lead Conversion"
+    ]
+  },
+  "conversion-central": {
+    "name": "Conversion Central - Business Services",
+    "category": "business-services",
+    "url": "https://www.healthbizhub.com/health-business-services/conversion-central",
+    "image": "/pictures/profile/pimage-143-308-photo.png",
+    "specialty": "digital-marketing",
+    "subcategory": "branding",
+    "tags": [
+      "Business Services",
+      "Digital Marketing",
+      "Branding"
+    ]
+  },
+  "conviction-marketing-agency": {
+    "name": "Conviction Marketing Agency - Business Services",
+    "category": "business-services",
+    "url": "https://www.healthbizhub.com/health-business-services/conviction-marketing-agency",
+    "image": "/pictures/profile/pimage-118-485-photo.png",
+    "specialty": "digital-marketing",
+    "subcategory": "copywriting",
+    "tags": [
+      "Business Services",
+      "Digital Marketing",
+      "Copywriting"
+    ]
+  },
+  "cynthia-garcia": {
+    "name": "Cynthia Garcia - Business Services",
+    "category": "business-services",
+    "url": "https://www.healthbizhub.com/health-business-services/cynthia-garcia",
+    "image": "/pictures/profile/pimage-86-436-photo.png",
+    "specialty": "education",
+    "subcategory": "other-education",
+    "tags": [
+      "Business Services",
+      "Education",
+      "Others in Education"
+    ]
+  },
+  "delphi": {
+    "name": "Delphi - Business Services",
+    "category": "business-services",
+    "url": "https://www.healthbizhub.com/health-business-services/delphi",
+    "image": "/pictures/profile/pimage-77-278-photo.png",
+    "specialty": "ai",
+    "subcategory": "automation",
+    "tags": [
+      "Business Services",
+      "AI",
+      "Business Automation & Scaling"
+    ]
+  },
+  "deltarev": {
+    "name": "DeltaRev - Business Services",
+    "category": "business-services",
+    "url": "https://www.healthbizhub.com/health-business-services/deltarev",
+    "image": "/pictures/profile/pimage-153-205-photo.png",
+    "specialty": "business-operations",
+    "subcategory": "crm-automation",
+    "tags": [
+      "Business Services",
+      "Business Operations",
+      "CRM Automation"
+    ]
+  },
+  "dr-doni": {
+    "name": "Dr. Doni - Business Services",
+    "category": "business-services",
+    "url": "https://www.healthbizhub.com/health-business-services/dr-doni",
+    "image": "/pictures/profile/pimage-92-226-photo.png",
+    "specialty": "education",
+    "subcategory": "other-education",
+    "tags": [
+      "Business Services",
+      "Education",
+      "Others in Education"
+    ]
+  },
+  "emiko-design-studio": {
+    "name": "Emiko Design Studio - Business Services",
+    "category": "business-services",
+    "url": "https://www.healthbizhub.com/health-business-services/emiko-design-studio",
+    "image": "/pictures/profile/pimage-108-328-photo.png",
+    "specialty": "digital-marketing",
+    "subcategory": "graphic-design",
+    "tags": [
+      "Business Services",
+      "Digital Marketing",
+      "Graphic Design"
+    ]
+  },
+  "foothills-professional-pharmacy": {
+    "name": "Foothills Professional Pharmacy - Business Services",
+    "category": "business-services",
+    "url": "https://www.healthbizhub.com/health-business-services/foothills-professional-pharmacy",
+    "image": "/pictures/profile/pimage-173-149-photo.png",
+    "specialty": "business-operations",
+    "subcategory": "pharmacy",
+    "tags": [
+      "Business Services",
+      "Business Operations",
+      "Specialty Compounding Pharmacy"
+    ]
+  },
+  "garrett-gunderson": {
+    "name": "Garrett Gunderson - Business Services",
+    "category": "business-services",
+    "url": "https://www.healthbizhub.com/health-business-services/garrett-gunderson",
+    "image": "/pictures/profile/pimage-185-373-photo.png",
+    "specialty": "financial",
+    "subcategory": "financial-strategists",
+    "tags": [
+      "Business Services",
+      "Financial",
+      "Financial Strategists"
+    ]
+  },
+  "geffner-productions": {
+    "name": "Geffner Productions - Business Services",
+    "category": "business-services",
+    "url": "https://www.healthbizhub.com/health-business-services/geffner-productions",
+    "image": "/pictures/profile/pimage-106-76-photo.png",
+    "specialty": "digital-marketing",
+    "subcategory": "video-production",
+    "tags": [
+      "Business Services",
+      "Digital Marketing",
+      "Video Production"
+    ]
+  },
+  "gethealthy-store": {
+    "name": "GetHealthy.store - Business Services",
+    "category": "business-services",
+    "url": "https://www.healthbizhub.com/health-business-services/gethealthy-store",
+    "image": "/pictures/profile/pimage-41-108-photo.png",
+    "specialty": "ecommerce",
+    "subcategory": "ecommerce-platforms",
+    "tags": [
+      "Business Services",
+      "eCommerce",
+      "eCommerce"
+    ]
+  },
+  "giftc2b7ology-group": {
+    "name": "GIFT\u00b7OLOGY Group - Business Services",
+    "category": "business-services",
+    "url": "https://www.healthbizhub.com/health-business-services/gift%C2%B7ology-group",
+    "image": "/pictures/profile/pimage-120-8-photo.png",
+    "specialty": "business-operations",
+    "subcategory": "marketing-referral",
+    "tags": [
+      "Business Services",
+      "Business Operations",
+      "Marketing & Referral Systems"
+    ]
+  },
+  "greenspan-consulting": {
+    "name": "Greenspan Consulting - Business Services",
+    "category": "business-services",
+    "url": "https://www.healthbizhub.com/health-business-services/greenspan-consulting",
+    "image": "/pictures/profile/pimage-124-67-photo.png",
+    "specialty": "digital-marketing",
+    "subcategory": "branding",
+    "tags": [
+      "Business Services",
+      "Digital Marketing",
+      "Branding"
+    ]
+  },
+  "hipaamate": {
+    "name": "HIPAAMATE - Business Services",
+    "category": "business-services",
+    "url": "https://www.healthbizhub.com/health-business-services/hipaamate",
+    "image": "/pictures/profile/pimage-138-89-photo.png",
+    "specialty": "practice-management",
+    "subcategory": "practice-management-software",
+    "tags": [
+      "Business Services",
+      "Practice Management",
+      "Practice Management"
+    ]
+  },
+  "international-payments-solutions": {
+    "name": "International Payments Solutions - Business Services",
+    "category": "business-services",
+    "url": "https://www.healthbizhub.com/health-business-services/international-payments-solutions",
+    "image": "/pictures/profile/pimage-95-216-photo.png",
+    "specialty": "financial",
+    "subcategory": "payment-processing",
+    "tags": [
+      "Business Services",
+      "Financial",
+      "Payment Processing"
+    ]
+  },
+  "intrigue-agency": {
+    "name": "Intrigue Agency - Business Services",
+    "category": "business-services",
+    "url": "https://www.healthbizhub.com/health-business-services/intrigue-agency",
+    "image": "/pictures/profile/pimage-128-459-photo.png",
+    "specialty": "business-operations",
+    "subcategory": "messaging-strategy",
+    "tags": [
+      "Business Services",
+      "Business Operations",
+      "Messaging Strategy for Businesses"
+    ]
+  },
+  "ivitamin": {
+    "name": "IVitamin - Business Services",
+    "category": "business-services",
+    "url": "https://www.healthbizhub.com/health-business-services/ivitamin",
+    "image": "/pictures/profile/pimage-159-150-photo.png",
+    "specialty": "franchise",
+    "subcategory": "iv-therapy",
+    "tags": [
+      "Business Services",
+      "Franchise Services",
+      "IV Therapy"
+    ]
+  },
+  "knowewell-pbc": {
+    "name": "KnoWEwell, PBC - Business Services",
+    "category": "business-services",
+    "url": "https://www.healthbizhub.com/health-business-services/knowewell-pbc",
+    "image": "/pictures/profile/pimage-32-344-photo.png",
+    "specialty": "education",
+    "subcategory": "other-education",
+    "tags": [
+      "Business Services",
+      "Education",
+      "Others in Education"
+    ]
+  },
+  "left-right-labs": {
+    "name": "Left Right Labs",
+    "category": "business-services",
+    "url": "https://www.healthbizhub.com/promotional-offers/left-right-labs",
+    "image": null,
+    "specialty": "digital-marketing",
+    "subcategory": "branding",
+    "tags": [
+      "Business Services",
+      "Digital Marketing",
+      "Branding"
+    ]
+  },
+  "legally-mine-llc": {
+    "name": "Legally Mine, LLC - Business Services",
+    "category": "business-services",
+    "url": "https://www.healthbizhub.com/health-business-services/legally-mine-llc",
+    "image": "/pictures/profile/pimage-154-424-photo.png",
+    "specialty": "legal",
+    "subcategory": "asset-protection",
+    "tags": [
+      "Business Services",
+      "Legal",
+      "Asset Protection"
+    ]
+  },
+  "linza-advisors-inc": {
+    "name": "Linza Advisors Inc. - Business Services",
+    "category": "business-services",
+    "url": "https://www.healthbizhub.com/health-business-services/linza-advisors-inc",
+    "image": "/pictures/profile/pimage-25-137-photo.jpg",
+    "specialty": "financial",
+    "subcategory": "other-financial",
+    "tags": [
+      "Business Services",
+      "Financial",
+      "Others in Financial"
+    ]
+  },
+  "lisa-fraley-legal-coach-llc": {
+    "name": "Lisa Fraley Legal Coach LLC - Business Services",
+    "category": "business-services",
+    "url": "https://www.healthbizhub.com/health-business-services/lisa-fraley-legal-coach-llc",
+    "image": "/pictures/profile/pimage-23-316-photo.png",
+    "specialty": "legal",
+    "subcategory": "legal-templates",
+    "tags": [
+      "Business Services",
+      "Legal",
+      "Legal Templates"
+    ]
+  },
+  "mcfall-podcast-productions": {
+    "name": "McFall Podcast Productions - Business Services",
+    "category": "business-services",
+    "url": "https://www.healthbizhub.com/health-business-services/mcfall-podcast-productions",
+    "image": "/pictures/profile/pimage-182-264-photo.png",
+    "specialty": "podcast",
+    "subcategory": "podcast-management",
+    "tags": [
+      "Business Services",
+      "Podcast",
+      "Podcast Management Services"
+    ]
+  },
+  "merchant-processing-pros": {
+    "name": "Merchant Processing Pros - Business Services",
+    "category": "services",
+    "url": "https://www.healthbizhub.com/health-business-services/merchant-processing-pros",
+    "image": null
+  },
+  "microsite-crtx": {
+    "name": "Microsite   CRTX - Business Services",
+    "category": "business-services",
+    "url": "https://www.healthbizhub.com/health-business-services/microsite-crtx",
+    "image": "/pictures/profile/pimage-134-33-photo.png",
+    "specialty": "business-operations",
+    "subcategory": "online-advertising",
+    "tags": [
+      "Business Services",
+      "Business Operations",
+      "Online Advertising"
+    ]
+  },
+  "mike-kim-agency": {
+    "name": "Mike Kim Agency - Business Services",
+    "category": "services",
+    "url": "https://www.healthbizhub.com/health-business-services/mike-kim-agency",
+    "image": null
+  },
+  "mike-koenigs": {
+    "name": "Mike Koenigs - Business Services",
+    "category": "business-services",
+    "url": "https://www.healthbizhub.com/health-business-services/mike-koenigs",
+    "image": "/pictures/profile/pimage-39-184-photo.png",
+    "specialty": "ai",
+    "subcategory": "automation",
+    "tags": [
+      "Business Services",
+      "AI",
+      "Business Automation & Scaling"
+    ]
+  },
+  "new-information": {
+    "name": "New Information - Business Services",
+    "category": "business-services",
+    "url": "https://www.healthbizhub.com/health-business-services/new-information",
+    "image": "/pictures/profile/pimage-129-478-photo.jpg",
+    "specialty": "digital-marketing",
+    "subcategory": "client-conversions",
+    "tags": [
+      "Business Services",
+      "Digital Marketing",
+      "Client Conversions"
+    ]
+  },
+  "podwritten": {
+    "name": "PodWritten - Business Services",
+    "category": "business-services",
+    "url": "https://www.healthbizhub.com/health-business-services/podwritten",
+    "image": "/pictures/profile/pimage-115-263-photo.jpg",
+    "specialty": "podcast",
+    "subcategory": "podcast-guesting",
+    "tags": [
+      "Business Services",
+      "Podcast",
+      "Podcast Guesting"
+    ]
+  },
+  "practice-better": {
+    "name": "Practice Better - Business Services",
+    "category": "business-services",
+    "url": "https://www.healthbizhub.com/health-business-services/practice-better",
+    "image": "/pictures/profile/pimage-144-408-photo.png",
+    "specialty": "practice-management",
+    "subcategory": "practice-management-software",
+    "tags": [
+      "Business Services",
+      "Practice Management",
+      "Practice Management"
+    ]
+  },
+  "prime-corporate-services": {
+    "name": "Prime Corporate Services - Business Services",
+    "category": "business-services",
+    "url": "https://www.healthbizhub.com/health-business-services/prime-corporate-services",
+    "image": "/pictures/profile/pimage-109-418-photo.png",
+    "specialty": "financial",
+    "subcategory": "other-financial",
+    "tags": [
+      "Business Services",
+      "Financial",
+      "Others in Financial"
+    ]
+  },
+  "reva-global-medical": {
+    "name": "REVA Global Medical - Business Services",
+    "category": "business-services",
+    "url": "https://www.healthbizhub.com/health-business-services/reva-global-medical",
+    "image": "/pictures/profile/pimage-147-360-photo.jpg",
+    "specialty": "virtual-assistant",
+    "subcategory": "virtual-assistant",
+    "tags": [
+      "Business Services",
+      "Virtual Assistant Services",
+      "Virtual Assistant Services"
+    ]
+  },
+  "rising-oak-advisory": {
+    "name": "Rising Oak Advisory - Business Services",
+    "category": "business-services",
+    "url": "https://www.healthbizhub.com/health-business-services/rising-oak-advisory",
+    "image": "/pictures/profile/pimage-114-100-photo.png",
+    "specialty": "financial",
+    "subcategory": "other-financial",
+    "tags": [
+      "Business Services",
+      "Financial",
+      "Others in Financial"
+    ]
+  },
+  "run-like-clockwork": {
+    "name": "Run Like Clockwork - Business Services",
+    "category": "business-services",
+    "url": "https://www.healthbizhub.com/health-business-services/run-like-clockwork",
+    "image": "/pictures/profile/pimage-126-406-photo.png",
+    "specialty": "business-operations",
+    "subcategory": "operational-efficiency",
+    "tags": [
+      "Business Services",
+      "Business Operations",
+      "Operational Efficiency"
+    ]
+  },
+  "sawtooth-media-group": {
+    "name": "Sawtooth Media Group - Business Services",
+    "category": "services",
+    "url": "https://www.healthbizhub.com/health-business-services/sawtooth-media-group",
+    "image": null
+  },
+  "scott-mcfall-productions": {
+    "name": "Scott McFall Productions - Business Services",
+    "category": "business-services",
+    "url": "https://www.healthbizhub.com/health-business-services/scott-mcfall-productions",
+    "image": "/pictures/profile/pimage-151-154-photo.jpg",
+    "specialty": "podcast",
+    "subcategory": "podcast-editing",
+    "tags": [
+      "Business Services",
+      "Podcast",
+      "Podcast Editing and Production"
+    ]
+  },
+  "scribe-media": {
+    "name": "Scribe Media - Business Services",
+    "category": "business-services",
+    "url": "https://www.healthbizhub.com/health-business-services/scribe-media",
+    "image": "/pictures/profile/pimage-123-72-photo.jpeg",
+    "specialty": "publishing",
+    "subcategory": "book-publishing",
+    "tags": [
+      "Business Services",
+      "Publishing",
+      "Book Publishing"
+    ]
+  },
+  "share-one": {
+    "name": "Share.One - Business Services",
+    "category": "business-services",
+    "url": "https://www.healthbizhub.com/health-business-services/share-one",
+    "image": "/pictures/profile/pimage-22-447-photo.png",
+    "specialty": "digital-marketing",
+    "subcategory": "video-testimonials",
+    "tags": [
+      "Business Services",
+      "Digital Marketing",
+      "Video Testimonials"
+    ]
+  },
+  "shipfusion": {
+    "name": "Shipfusion - Business Services",
+    "category": "business-services",
+    "url": "https://www.healthbizhub.com/health-business-services/shipfusion",
+    "image": "/pictures/profile/pimage-57-449-photo.png",
+    "specialty": "fulfillment",
+    "subcategory": "fulfillment-services",
+    "tags": [
+      "Business Services",
+      "Fulfillment",
+      "Fulfillment"
+    ]
+  },
+  "society22-pr": {
+    "name": "Society22 PR - Business Services",
+    "category": "business-services",
+    "url": "https://www.healthbizhub.com/health-business-services/society22-pr",
+    "image": "/pictures/profile/pimage-105-291-photo.jpeg",
+    "specialty": "digital-marketing",
+    "subcategory": "public-relations",
+    "tags": [
+      "Business Services",
+      "Digital Marketing",
+      "Public Relations"
+    ]
+  },
+  "spidererc": {
+    "name": "SpiderERC - Business Services",
+    "category": "services",
+    "url": "https://www.healthbizhub.com/health-business-services/spidererc",
+    "image": null
+  },
+  "the-awb-firm": {
+    "name": "The AWB Firm - Business Services",
+    "category": "business-services",
+    "url": "https://www.healthbizhub.com/health-business-services/the-awb-firm",
+    "image": "/pictures/profile/pimage-125-226-photo.png",
+    "specialty": "legal",
+    "subcategory": "legal-templates",
+    "tags": [
+      "Business Services",
+      "Legal",
+      "Legal Templates"
+    ]
+  },
+  "the-bo-eason-experience": {
+    "name": "The Bo Eason Experience - Business Services",
+    "category": "business-services",
+    "url": "https://www.healthbizhub.com/health-business-services/the-bo-eason-experience",
+    "image": "/pictures/profile/pimage-137-302-photo.png",
+    "specialty": "education",
+    "subcategory": "storytelling",
+    "tags": [
+      "Business Services",
+      "Education",
+      "Storytelling"
+    ]
+  },
+  "the-confident-clinician": {
+    "name": "The Confident Clinician - Business Services",
+    "category": "business-services",
+    "url": "https://www.healthbizhub.com/health-business-services/the-confident-clinician",
+    "image": "/pictures/profile/pimage-16-306-photo.png",
+    "specialty": "education",
+    "subcategory": "other-education",
+    "tags": [
+      "Business Services",
+      "Education",
+      "Others in Education"
+    ]
+  },
+  "the-podcast-team": {
+    "name": "The Podcast Team - Business Services",
+    "category": "services",
+    "url": "https://www.healthbizhub.com/health-business-services/the-podcast-team",
+    "image": null
+  },
+  "vidfluence": {
+    "name": "Vidfluence - Business Services",
+    "category": "business-services",
+    "url": "https://www.healthbizhub.com/health-business-services/vidfluence",
+    "image": "/pictures/profile/pimage-26-442-photo.png",
+    "specialty": "social-media",
+    "subcategory": "youtube",
+    "tags": [
+      "Business Services",
+      "Social Media",
+      "YouTube"
+    ]
+  },
+  "viral-integrity-digital-marketing-copy-agency": {
+    "name": "Viral Integrity Digital Marketing / Copy Agency - Business Services",
+    "category": "business-services",
+    "url": "https://www.healthbizhub.com/health-business-services/viral-integrity-digital-marketing-copy-agency",
+    "image": "/pictures/profile/pimage-85-307-photo.png",
+    "specialty": "digital-marketing",
+    "subcategory": "copywriting",
+    "tags": [
+      "Business Services",
+      "Digital Marketing",
+      "Copywriting"
+    ]
+  },
+  "virtual-rockstar": {
+    "name": "Virtual Rockstar - Business Services",
+    "category": "business-services",
+    "url": "https://www.healthbizhub.com/health-business-services/virtual-rockstar",
+    "image": "/pictures/profile/pimage-79-420-photo.png",
+    "specialty": "virtual-assistant",
+    "subcategory": "virtual-assistant",
+    "tags": [
+      "Business Services",
+      "Virtual Assistant Services",
+      "Virtual Assistant Services"
+    ]
+  },
+  "virtuwell-balance": {
+    "name": "Virtuwell Balance - Business Services",
+    "category": "business-services",
+    "url": "https://www.healthbizhub.com/health-business-services/virtuwell-balance",
+    "image": "/pictures/profile/pimage-135-480-photo.png",
+    "specialty": "digital-marketing",
+    "subcategory": "branding",
+    "tags": [
+      "Business Services",
+      "Digital Marketing",
+      "Branding"
+    ]
+  },
+  "weassist-io": {
+    "name": "WeAssist.io - Business Services",
+    "category": "business-services",
+    "url": "https://www.healthbizhub.com/health-business-services/weassist-io",
+    "image": "/pictures/profile/pimage-146-385-photo.png",
+    "specialty": "virtual-assistant",
+    "subcategory": "virtual-assistant",
+    "tags": [
+      "Business Services",
+      "Virtual Assistant Services",
+      "Virtual Assistant Services"
+    ]
+  },
+  "wellness-writer": {
+    "name": "Wellness Writer - Business Services",
+    "category": "supplements",
+    "url": "https://www.healthbizhub.com/health-business-services/wellness-writer",
+    "image": null
+  },
+  "wise-whisper": {
+    "name": "Wise Whisper - Business Services",
+    "category": "business-services",
+    "url": "https://www.healthbizhub.com/health-business-services/wise-whisper",
+    "image": "/pictures/profile/pimage-136-465-photo.png",
+    "specialty": "education",
+    "subcategory": "signature-talk",
+    "tags": [
+      "Business Services",
+      "Education",
+      "Signature Talk Coaching"
+    ]
+  },
+  "zigimedia": {
+    "name": "ZigiMedia - Business Services",
+    "category": "services",
+    "url": "https://www.healthbizhub.com/health-business-services/zigimedia",
+    "image": null
+  },
+  "90-minute-books-promotional-offers": {
+    "name": "90-Minute Books Promotional Offers",
+    "category": "business-services",
+    "url": "https://www.healthbizhub.com/promotional-offers/90-minute-books-promotional-offers",
+    "image": null,
+    "specialty": "publishing",
+    "subcategory": "book-publishing",
+    "tags": [
+      "Business Services",
+      "Publishing",
+      "Book Publishing"
+    ]
+  },
+  "airdoctor-promotional-offers": {
+    "name": "AirDoctor Promotional Offers",
+    "category": "other",
+    "url": "https://www.healthbizhub.com/promotional-offers/airdoctor-promotional-offers",
+    "image": null
+  },
+  "aquatru-promotional-offers": {
+    "name": "AquaTru Promotional Offers",
+    "category": "other",
+    "url": "https://www.healthbizhub.com/promotional-offers/aquatru-promotional-offers",
+    "image": null
+  },
+  "bioniq-go": {
+    "name": "Bioniq GO",
+    "category": "affiliate-products",
+    "url": "https://www.healthbizhub.com/promotional-offers/bioniq-go",
+    "image": null,
+    "specialty": "supplements",
+    "subcategory": "specialty-supplements",
+    "tags": [
+      "Affiliate Products",
+      "Supplements",
+      "Specialty Supplements"
+    ]
+  },
+  "bioniq-pro": {
+    "name": "Bioniq PRO",
+    "category": "affiliate-products",
+    "url": "https://www.healthbizhub.com/promotional-offers/bioniq-pro",
+    "image": null,
+    "specialty": "supplements",
+    "subcategory": "specialty-supplements",
+    "tags": [
+      "Affiliate Products",
+      "Supplements",
+      "Specialty Supplements"
+    ]
+  },
+  "book-introductory-call-here": {
+    "name": "Book introductory call here",
+    "category": "other",
+    "url": "https://www.healthbizhub.com/promotional-offers/book-introductory-call-here",
+    "image": null
+  },
+  "brand-better-promotional-offers": {
+    "name": "Brand Better Promotional Offers",
+    "category": "other",
+    "url": "https://www.healthbizhub.com/promotional-offers/brand-better-promotional-offers",
+    "image": null
+  },
+  "breakthrough-dna": {
+    "name": "Breakthrough DNA",
+    "category": "other",
+    "url": "https://www.healthbizhub.com/promotional-offers/breakthrough-dna",
+    "image": null
+  },
+  "bubs-naturals-promotional-offers": {
+    "name": "BUBS Naturals Promotional Offers",
+    "category": "affiliate-products",
+    "url": "https://www.healthbizhub.com/promotional-offers/bubs-naturals-promotional-offers",
+    "image": null,
+    "specialty": "supplements",
+    "subcategory": "specialty-supplements",
+    "tags": [
+      "Affiliate Products",
+      "Supplements",
+      "Specialty Supplements"
+    ]
+  },
+  "circadian-rhythm": {
+    "name": "Circadian Rhythm",
+    "category": "other",
+    "url": "https://www.healthbizhub.com/promotional-offers/circadian-rhythm",
+    "image": null
+  },
+  "closers-io-promotional-offer": {
+    "name": "Closers.io Promotional Offer",
+    "category": "business-services",
+    "url": "https://www.healthbizhub.com/promotional-offers/closers-io-promotional-offer",
+    "image": null,
+    "specialty": "business-operations",
+    "subcategory": "sales",
+    "tags": [
+      "Business Services",
+      "Business Operations",
+      "Sales"
+    ]
+  },
+  "delphi-promotional-offers": {
+    "name": "Delphi Promotional Offers",
+    "category": "business-services",
+    "url": "https://www.healthbizhub.com/promotional-offers/delphi-promotional-offers",
+    "image": null,
+    "specialty": "ai",
+    "subcategory": "automation",
+    "tags": [
+      "Business Services",
+      "AI",
+      "Business Automation & Scaling"
+    ]
+  },
+  "discount-available": {
+    "name": "Discount Available",
+    "category": "testing",
+    "url": "https://www.healthbizhub.com/promotional-offers/discount-available",
+    "image": null
+  },
+  "discount-offer": {
+    "name": "Discount Offer",
+    "category": "other",
+    "url": "https://www.healthbizhub.com/promotional-offers/discount-offer",
+    "image": null
+  },
+  "discounted-products": {
+    "name": "Discounted Products",
+    "category": "other",
+    "url": "https://www.healthbizhub.com/promotional-offers/discounted-products",
+    "image": null
+  },
+  "flowpresso": {
+    "name": "Flowpresso",
+    "category": "other",
+    "url": "https://www.healthbizhub.com/promotional-offers/flowpresso",
+    "image": null
+  },
+  "free-discovery-call": {
+    "name": "Free discovery call",
+    "category": "other",
+    "url": "https://www.healthbizhub.com/promotional-offers/free-discovery-call",
+    "image": null
+  },
+  "greenspan-consulting-promotional-offer": {
+    "name": "Greenspan Consulting Promotional Offer",
+    "category": "business-services",
+    "url": "https://www.healthbizhub.com/promotional-offers/greenspan-consulting-promotional-offer",
+    "image": null,
+    "specialty": "digital-marketing",
+    "subcategory": "branding",
+    "tags": [
+      "Business Services",
+      "Digital Marketing",
+      "Branding"
+    ]
+  },
+  "histamine-balance": {
+    "name": "Histamine Balance",
+    "category": "other",
+    "url": "https://www.healthbizhub.com/promotional-offers/histamine-balance",
+    "image": null
+  },
+  "inbody-promotional-offers": {
+    "name": "InBody Promotional Offers",
+    "category": "affiliate-products",
+    "url": "https://www.healthbizhub.com/promotional-offers/inbody-promotional-offers",
+    "image": "https://www.healthbizhub.com/images/member_uploads/member_c935759df56f27b73ecb2b95e35e2cad/3d41b9a0cd903bf290b042bc326b686ad6ef8046.png",
+    "specialty": "equipment",
+    "subcategory": "body-composition",
+    "tags": [
+      "Affiliate Products",
+      "Equipment",
+      "Body Composition"
+    ]
+  },
+  "inflektion-on-behalf-of-power-plate": {
+    "name": "Inflektion on behalf of Power Plate",
+    "category": "other",
+    "url": "https://www.healthbizhub.com/promotional-offers/inflektion-on-behalf-of-power-plate",
+    "image": null
+  },
+  "ivitamin-exclusive-offer": {
+    "name": "IVitamin Exclusive Offer",
+    "category": "business-services",
+    "url": "https://www.healthbizhub.com/promotional-offers/ivitamin-exclusive-offer",
+    "image": null,
+    "specialty": "franchise",
+    "subcategory": "iv-therapy",
+    "tags": [
+      "Business Services",
+      "Franchise Services",
+      "IV Therapy"
+    ]
+  },
+  "jaspr-promotional-offers": {
+    "name": "Jaspr Promotional Offers",
+    "category": "affiliate-products",
+    "url": "https://www.healthbizhub.com/promotional-offers/jaspr-promotional-offers",
+    "image": null,
+    "specialty": "air-purification",
+    "subcategory": "air-purifiers",
+    "tags": [
+      "Affiliate Products",
+      "Air Purification",
+      "Air Purifiers"
+    ]
+  },
+  "memorial-day-flash-sale": {
+    "name": "Memorial Day Flash Sale",
+    "category": "other",
+    "url": "https://www.healthbizhub.com/promotional-offers/memorial-day-flash-sale",
+    "image": null
+  },
+  "mike-koenigs-promotional-offers": {
+    "name": "Mike Koenigs Promotional Offers",
+    "category": "business-services",
+    "url": "https://www.healthbizhub.com/promotional-offers/mike-koenigs-promotional-offers",
+    "image": null,
+    "specialty": "ai",
+    "subcategory": "automation",
+    "tags": [
+      "Business Services",
+      "AI",
+      "Business Automation & Scaling"
+    ]
+  },
+  "muse-promotional-offers": {
+    "name": "Muse Promotional Offers",
+    "category": "affiliate-products",
+    "url": "https://www.healthbizhub.com/promotional-offers/muse-promotional-offers",
+    "image": null,
+    "specialty": "equipment",
+    "subcategory": "brain-health",
+    "tags": [
+      "Affiliate Products",
+      "Equipment",
+      "Brain Health"
+    ]
+  },
+  "myvisionfirst-discount": {
+    "name": "MyVisionFirst Discount",
+    "category": "affiliate-products",
+    "url": "https://www.healthbizhub.com/promotional-offers/myvisionfirst-discount",
+    "image": null,
+    "specialty": "vision",
+    "subcategory": "performance-lenses",
+    "tags": [
+      "Affiliate Products",
+      "Vision",
+      "Digital Performance Lenses"
+    ]
+  },
+  "new-information-promotional-offers": {
+    "name": "New Information Promotional Offers",
+    "category": "business-services",
+    "url": "https://www.healthbizhub.com/promotional-offers/new-information-promotional-offers",
+    "image": null,
+    "specialty": "digital-marketing",
+    "subcategory": "client-conversions",
+    "tags": [
+      "Business Services",
+      "Digital Marketing",
+      "Client Conversions"
+    ]
+  },
+  "parasympathetic": {
+    "name": "Parasympathetic",
+    "category": "other",
+    "url": "https://www.healthbizhub.com/promotional-offers/parasympathetic",
+    "image": null
+  },
+  "podwritten-promotional-offer": {
+    "name": "PodWritten Promotional Offer",
+    "category": "business-services",
+    "url": "https://www.healthbizhub.com/promotional-offers/podwritten-promotional-offer",
+    "image": null,
+    "specialty": "podcast",
+    "subcategory": "podcast-guesting",
+    "tags": [
+      "Business Services",
+      "Podcast",
+      "Podcast Guesting"
+    ]
+  },
+  "practitioner-discount": {
+    "name": "Practitioner Discount",
+    "category": "other",
+    "url": "https://www.healthbizhub.com/promotional-offers/practitioner-discount",
+    "image": null
+  },
+  "prime-corporate-services-promotional-offers": {
+    "name": "Prime Corporate Services Promotional Offers",
+    "category": "business-services",
+    "url": "https://www.healthbizhub.com/promotional-offers/prime-corporate-services-promotional-offers",
+    "image": null,
+    "specialty": "financial",
+    "subcategory": "other-financial",
+    "tags": [
+      "Business Services",
+      "Financial",
+      "Others in Financial"
+    ]
+  },
+  "purity-coffee-promotional-offers": {
+    "name": "Purity Coffee Promotional Offers",
+    "category": "affiliate-products",
+    "url": "https://www.healthbizhub.com/promotional-offers/purity-coffee-promotional-offers",
+    "image": null,
+    "specialty": "food-nutrition",
+    "subcategory": "coffee",
+    "tags": [
+      "Affiliate Products",
+      "Food and Nutrition",
+      "Coffee"
+    ]
+  },
+  "queen-of-the-thrones-offers": {
+    "name": "Queen of the Thrones Offers",
+    "category": "affiliate-products",
+    "url": "https://www.healthbizhub.com/promotional-offers/queen-of-the-thrones-offers",
+    "image": null,
+    "specialty": "body-optimization",
+    "subcategory": "other-optimization",
+    "tags": [
+      "Affiliate Products",
+      "Body Optimization",
+      "Others in Body Optimization"
+    ]
+  },
+  "recharge-health-as-promotional-offers": {
+    "name": "Recharge Health AS Promotional Offers",
+    "category": "affiliate-products",
+    "url": "https://www.healthbizhub.com/promotional-offers/recharge-health-as-promotional-offers",
+    "image": null,
+    "specialty": "body-optimization",
+    "subcategory": "infrared",
+    "tags": [
+      "Affiliate Products",
+      "Body Optimization",
+      "Infrared"
+    ]
+  },
+  "relax-saunas-promotional-offers": {
+    "name": "Relax Saunas Promotional Offers",
+    "category": "affiliate-products",
+    "url": "https://www.healthbizhub.com/promotional-offers/relax-saunas-promotional-offers",
+    "image": null,
+    "specialty": "equipment",
+    "subcategory": "infrared-saunas",
+    "tags": [
+      "Affiliate Products",
+      "Equipment",
+      "Infrared Saunas"
+    ]
+  },
+  "rootless-promotional-offers": {
+    "name": "Rootless Promotional Offers",
+    "category": "affiliate-products",
+    "url": "https://www.healthbizhub.com/promotional-offers/rootless-promotional-offers",
+    "image": null,
+    "specialty": "supplements",
+    "subcategory": "specialty-supplements",
+    "tags": [
+      "Affiliate Products",
+      "Supplements",
+      "Specialty Supplements"
+    ]
+  },
+  "run-like-clockwork-promotional-offers": {
+    "name": "Run Like Clockwork Promotional Offers",
+    "category": "business-services",
+    "url": "https://www.healthbizhub.com/promotional-offers/run-like-clockwork-promotional-offers",
+    "image": null,
+    "specialty": "business-operations",
+    "subcategory": "operational-efficiency",
+    "tags": [
+      "Business Services",
+      "Business Operations",
+      "Operational Efficiency"
+    ]
+  },
+  "scribe-media-promotional-offer": {
+    "name": "Scribe Media Promotional Offer",
+    "category": "business-services",
+    "url": "https://www.healthbizhub.com/promotional-offers/scribe-media-promotional-offer",
+    "image": null,
+    "specialty": "publishing",
+    "subcategory": "book-publishing",
+    "tags": [
+      "Business Services",
+      "Publishing",
+      "Book Publishing"
+    ]
+  },
+  "second-opinion": {
+    "name": "Second Opinion",
+    "category": "other",
+    "url": "https://www.healthbizhub.com/promotional-offers/second-opinion",
+    "image": null
+  },
+  "the-awb-firm-promotional-offers": {
+    "name": "The AWB Firm Promotional Offers",
+    "category": "business-services",
+    "url": "https://www.healthbizhub.com/promotional-offers/the-awb-firm-promotional-offers",
+    "image": null,
+    "specialty": "legal",
+    "subcategory": "legal-templates",
+    "tags": [
+      "Business Services",
+      "Legal",
+      "Legal Templates"
+    ]
+  },
+  "the-certification-model": {
+    "name": "The Certification Model",
+    "category": "education",
+    "url": "https://www.healthbizhub.com/promotional-offers/the-certification-model",
+    "image": null
+  },
+  "the-certification-model-6-step-checklist-pdf": {
+    "name": "The Certification Model  6-Step Checklist PDF",
+    "category": "education",
+    "url": "https://www.healthbizhub.com/promotional-offers/the-certification-model-6-step-checklist-pdf",
+    "image": null
+  },
+  "the-certification-model-freedom-file-pdf": {
+    "name": "The Certification Model Freedom File PDF",
+    "category": "education",
+    "url": "https://www.healthbizhub.com/promotional-offers/the-certification-model-freedom-file-pdf",
+    "image": null
+  },
+  "the-certification-model-masterclass": {
+    "name": "The Certification Model Masterclass",
+    "category": "education",
+    "url": "https://www.healthbizhub.com/promotional-offers/the-certification-model-masterclass",
+    "image": null
+  },
+  "the-confident-clinician-promotional-offers": {
+    "name": "The Confident Clinician Promotional Offers",
+    "category": "business-services",
+    "url": "https://www.healthbizhub.com/promotional-offers/the-confident-clinician-promotional-offers",
+    "image": null,
+    "specialty": "education",
+    "subcategory": "other-education",
+    "tags": [
+      "Business Services",
+      "Education",
+      "Others in Education"
+    ]
+  },
+  "theia-health-promotional-offers": {
+    "name": "Theia Health Promotional Offers",
+    "category": "affiliate-products",
+    "url": "https://www.healthbizhub.com/promotional-offers/theia-health-promotional-offers",
+    "image": null,
+    "specialty": "wearables",
+    "subcategory": "data-analytics",
+    "tags": [
+      "Affiliate Products",
+      "Wearables",
+      "Data Analytics Platform"
+    ]
+  },
+  "vibrant-blue-oils-shop": {
+    "name": "Vibrant Blue Oils Shop",
+    "category": "affiliate-products",
+    "url": "https://www.healthbizhub.com/promotional-offers/vibrant-blue-oils-shop",
+    "image": null,
+    "specialty": "body-optimization",
+    "subcategory": "essential-oils",
+    "tags": [
+      "Affiliate Products",
+      "Body Optimization",
+      "Essential Oils"
+    ]
+  },
+  "vidfluence-promotional-offers": {
+    "name": "Vidfluence Promotional Offers",
+    "category": "business-services",
+    "url": "https://www.healthbizhub.com/promotional-offers/vidfluence-promotional-offers",
+    "image": null,
+    "specialty": "social-media",
+    "subcategory": "youtube",
+    "tags": [
+      "Business Services",
+      "Social Media",
+      "YouTube"
+    ]
+  },
+  "vitaboom-promotional-offers": {
+    "name": "Vitaboom Promotional Offers",
+    "category": "affiliate-products",
+    "url": "https://www.healthbizhub.com/promotional-offers/vitaboom-promotional-offers",
+    "image": null,
+    "specialty": "supplements",
+    "subcategory": "specialty-supplements",
+    "tags": [
+      "Affiliate Products",
+      "Supplements",
+      "Specialty Supplements"
+    ]
+  },
+  "wellness-writer-promos": {
+    "name": "Wellness Writer Promos",
+    "category": "supplements",
+    "url": "https://www.healthbizhub.com/promotional-offers/wellness-writer-promos",
+    "image": null
+  },
+  "wholesale-orders": {
+    "name": "Wholesale Orders",
+    "category": "other",
+    "url": "https://www.healthbizhub.com/promotional-offers/wholesale-orders",
+    "image": null
+  },
+  "wholesale-orders-over-1000-00": {
+    "name": "Wholesale Orders over $1000.00",
+    "category": "other",
+    "url": "https://www.healthbizhub.com/promotional-offers/wholesale-orders-over-1000-00",
+    "image": null
+  },
+  "wise-whisper-promotional-offers": {
+    "name": "Wise Whisper Promotional Offers",
+    "category": "business-services",
+    "url": "https://www.healthbizhub.com/promotional-offers/wise-whisper-promotional-offers",
+    "image": null,
+    "specialty": "education",
+    "subcategory": "signature-talk",
+    "tags": [
+      "Business Services",
+      "Education",
+      "Signature Talk Coaching"
+    ]
+  },
+  "your-first-video-testimonial-is-free": {
+    "name": "Your first video testimonial is FREE",
+    "category": "testing",
+    "url": "https://www.healthbizhub.com/promotional-offers/your-first-video-testimonial-is-free",
+    "image": null
+  },
+  "vibility": {
+    "name": "Vibility - Business Services",
+    "category": "health-biz-buzz",
+    "url": "https://www.healthbizhub.com/usa/san-antonio/health-business-services/vibility",
+    "image": null,
+    "specialty": "blog",
+    "subcategory": "health-biz-buzz-blogs",
+    "tags": [
+      "Health Biz Buzz",
+      "Blog",
+      "Blogs Health Biz Buzz"
+    ]
+  }
+}
